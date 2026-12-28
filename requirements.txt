@@ -3,7 +3,7 @@ pandas
 numpy
 scikit-learn==1.6.1
 imbalanced-learn==0.14.2
-joblib
+joblib==1.6.0
 matplotlib
 seaborn
 
